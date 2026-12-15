@@ -5657,6 +5657,99 @@ html[lang="ar"] input, html[lang="ar"] textarea { direction: rtl; text-align: ri
 /* 요금 구분 문구: 기존보다 한 단계 크게 */
 .ticket-row > span { font-size: 15px; font-weight: 700; }
 </style>
+
+<style id="mobile-language-qr-layout">
+/* Mobile header: keep language controls readable and QR code clearly separated. */
+@media (max-width: 700px) {
+  .hero .topline {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(72px, 22vw, 88px);
+    align-items: start;
+    column-gap: 10px;
+    row-gap: 8px;
+    width: 100%;
+  }
+
+  .hero .language-switch {
+    grid-column: 1;
+    grid-row: 1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    min-width: 0;
+    width: 100%;
+    margin: 0;
+    transform: none;
+    align-content: start;
+  }
+
+  .hero .language-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    min-height: 38px;
+    padding: 7px 4px;
+    font-size: clamp(10px, 2.8vw, 12px);
+    line-height: 1.15;
+    white-space: nowrap;
+    letter-spacing: 0;
+    border-radius: 10px;
+  }
+
+  .hero .hero-qr-link {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+    align-self: start;
+    width: 100%;
+    max-width: 88px;
+    min-width: 0;
+    padding: 4px;
+    margin: 0;
+    border-radius: 11px;
+  }
+
+  .hero .hero-qr {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .hero .hero-copy {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 10px;
+    padding: 12px 0 0;
+    transform: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero .topline {
+    grid-template-columns: minmax(0, 1fr) 72px;
+    column-gap: 8px;
+  }
+
+  .hero .language-switch {
+    gap: 5px;
+  }
+
+  .hero .language-btn {
+    min-height: 36px;
+    padding-inline: 2px;
+    font-size: 10px;
+  }
+
+  .hero .hero-qr-link {
+    width: 72px;
+  }
+}
+</style>
+
 </head>
 <body>
 <header class="hero" id="top">
@@ -5755,7 +5848,7 @@ html[lang="ar"] input, html[lang="ar"] textarea { direction: rtl; text-align: ri
 <div class="access-card"><span class="access-icon">♿</span><div><b>누구나 편안하게, 무장애 차량 운영</b><p>휠체어 탑승이 가능한 무장애 차량을 운영합니다.</p></div></div>
 <p class="tram-source">※ 운행 정보는 제공된 안내 내용을 기준으로 정리했습니다. 실제 운행 여부와 시간은 현장 상황에 따라 달라질 수 있으니 방문 당일 안내센터에서 확인해 주세요.</p>
 </section><section id="garden-intro"><div class="section-head"><h2>강과 숲이 만든<br/>초록 쉼표</h2><p class="section-desc">울산 도심을 흐르는 태화강 곁에 자리한 생태와 정원의 공간이에요.</p></div>
-<div class="guide"><svg aria-hidden="true" class="leaf" viewbox="0 0 80 80"><path d="M40 65Q7 45 22 15Q45 12 43 39Q52 9 69 18Q74 49 40 65" fill="#73ad72"></path><path d="M40 65Q40 40 57 25" fill="none" stroke="#39794e" stroke-width="3"></path></svg><p><strong>정원 이야기</strong>울산의 도심을 가로질러 동해만까지 총길이 48킬로미터의 1급수 생태하천인 태화강을 사이에 두고 울산광역시 중구와 남구에 걸쳐 펼쳐진 도심 속 수변형 자연주의 정원으로 2019년 7월 12일 국가정원으로 지정되었습니다.<br><br>인간과 자연이 함께 공존하는 친환경적인 생태공원으로 약 800여 종의 동식물과 생태·대나무·계절·수생·참여·무궁화 6개의 주제 아래따라 조성된 20여 개의 다양한 테마 공간을 천천히 만나보세요!</p></div>
+<div class="guide"><svg aria-hidden="true" class="leaf" viewbox="0 0 80 80"><path d="M40 65Q7 45 22 15Q45 12 43 39Q52 9 69 18Q74 49 40 65" fill="#73ad72"></path><path d="M40 65Q40 40 57 25" fill="none" stroke="#39794e" stroke-width="3"></path></svg><p><strong>정원 이야기</strong>울산의 도심을 가로질러 동해만까지 총길이 48킬로미터의 1급수 생태하천인 태화강을 사이에 두고 울산광역시 중구와 남구에 걸쳐 펼쳐진 도심 속 수변형 자연주의 정원으로 2019년 7월 12일 국가정원으로 지정되었습니다.<br><br>인간과 자연이 함께 공존하는 친환경적인 생태공원으로 약 800여 종의 동식물과 생태·대나무·계절·수생·참여·무궁화등 6개의 주제에 따라 조성된 20여 개의 다양한 테마 공간을 천천히 만나보세요!</p></div>
 <div aria-label="정원 핵심 정보" class="quick"><div class="stat"><b>제2호</b><span>대한민국 국가정원</span></div><div class="stat"><b>835,452㎡</b><span>전체 정원 면적</span></div><div class="stat"><b>무료</b><span>입장료</span></div></div></section>
 <section id="garden-spots"><div class="section-head"><h2>추천하는<br/>정원 산책</h2><p class="section-desc">놓치면 아쉬운 대표 공간을 먼저 소개할게요!</p></div>
 <div class="cards">
