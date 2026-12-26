@@ -6133,7 +6133,7 @@ html[lang="ar"] input, html[lang="ar"] textarea { direction: rtl; text-align: ri
   if (!['ko','en','ja','zh','ar'].includes(lang)) lang='ko';
   const dict=dictionaries[lang] || {}; const isKo=lang==='ko';
   document.documentElement.lang=lang==='zh'?'zh-CN':lang; document.documentElement.dir=lang==='ar'?'rtl':'ltr';
-  document.title=isKo?'태화강 국가정원 모바일 안내':(dict['태화강 국가정원 모바일 안내']||'Taehwagang National Garden Guide');
+  document.title={ko:'태화강 국가정원 전기관람차 모바일 안내',en:'Taehwagang National Garden Tram Mobile Guide',ja:'太和江国家庭園 園内トラム モバイルガイド',zh:'太和江国家庭园电动观光车移动导览',ar:'الدليل المحمول للترام الكهربائي في حديقة تايهواجانغ الوطنية'}[lang];
   const meta=document.querySelector('meta[name="description"]'); if(meta){if(!originalAttrs.has(meta))originalAttrs.set(meta,meta.content);meta.content=isKo?originalAttrs.get(meta):document.title;}
   const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT); let node;
   while((node=walker.nextNode())){const parent=node.parentElement;if(!parent||/^(SCRIPT|STYLE|NOSCRIPT)$/.test(parent.tagName)||parent.closest('.language-switch'))continue;if(!originalText.has(node))originalText.set(node,node.nodeValue);node.nodeValue=isKo?originalText.get(node):translate(originalText.get(node),lang);}
